@@ -36,4 +36,4 @@ Hier ist eine Übersicht der enthaltenen Simulationen und Werkzeuge. *(Der Quell
    ```
 
 ---
-*Entwickelt von [Dein Name] im Rahmen des Physikstudiums an der TU Dresden.*
+*Entwickelt von Linus Ranthan im Rahmen des Physikstudiums an der TU Dresden.*
